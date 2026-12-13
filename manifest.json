@@ -1,0 +1,9 @@
+{
+  "name": "Mind the Protocol",
+  "short_name": "Mind the Protocol",
+  "description": "AT Protocol on a cartridge shelf: twelve short cartridges covering its origin, identity, signed repos, Lexicons, XRPC, the firehose, AppViews, a post's journey, labels, sign-in, moving accounts and private Spaces, each with a quick quiz. Checked December 2026.",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "purpose": "any" }],
+  "sizing": { "width": 760, "height": 720, "minWidth": 320, "minHeight": 360 },
+  "categories": ["education", "reference"],
+  "theme_color": "#0078bf"
+}

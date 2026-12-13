@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0078bf"/>
+  <rect x="48" y="300" width="416" height="164" fill="#ff48b0"/>
+  <text x="256" y="250" font-family="Arial Black, Arial, sans-serif" font-size="200" font-weight="900" text-anchor="middle" fill="#f5efe0">AT</text>
+</svg>
